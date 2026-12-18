@@ -1,0 +1,22 @@
+
+student_id,study_hours,attendance,previous_score,department,result
+ST001,5,90,78,Computer Science,Pass
+ST002,2,65,45,Mechanical,Fail
+ST003,7,95,88,Computer Science,Pass
+ST004,4,80,67,Electrical,Pass
+ST005,1,55,38,Civil,Fail
+ST006,6,92,82,Mechanical,Pass
+ST007,,75,60,Electrical,Pass
+ST008,3,70,52,Civil,Fail
+ST009,8,98,91,Computer Science,Pass
+ST010,2,60,,Mechanical,Fail
+ST011,5,85,73,Electrical,Pass
+ST012,1,50,35,Civil,Fail
+ST013,7,90,86,Computer Science,Pass
+ST014,4,,65,Mechanical,Pass
+ST015,3,68,48,Electrical,Fail
+ST016,6,88,79,,Pass
+ST017,2,58,42,Civil,Fail
+ST018,9,99,95,Computer Science,Pass
+ST019,5,82,70,Mechanical,
+ST020,,72,55,Electrical,Fail

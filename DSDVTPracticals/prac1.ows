@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8'?>
+<scheme version="2.0" title="" description="">
+	<nodes>
+		<node id="0" name="File" qualified_name="Orange.widgets.data.owfile.OWFile" project_name="Orange3" version="" title="File" position="(-564.0, 233.0)" />
+		<node id="1" name="Data Table" qualified_name="Orange.widgets.data.owtable.OWTable" project_name="Orange3" version="" title="Data Table" position="(-343.0, 235.0)" />
+	</nodes>
+	<links>
+		<link id="0" source_node_id="0" sink_node_id="1" source_channel="Data" sink_channel="Data" enabled="true" source_channel_id="data" sink_channel_id="data" />
+	</links>
+	<annotations />
+	<thumbnail />
+	<node_properties>
+		<properties node_id="0" format="pickle">gASVWAUAAAAAAAB9lCiMC2FjdGl2ZV9wYXRolIweb3Jhbmdld2lkZ2V0LnV0aWxzLmZpbGVkaWFs
+b2dzlIwKUmVjZW50UGF0aJSTlCmBlH2UKIwHYWJzcGF0aJSMM0M6L1VzZXJzL0JTQ0lUIDQyL0Rv
+d25sb2Fkcy9zdHVkZW50X3BlcmZvcm1hbmNlLmNzdpSMBnByZWZpeJROjAdyZWxwYXRolE6MBXRp
+dGxllIwAlIwFc2hlZXSUaAyMC2ZpbGVfZm9ybWF0lE51YowSY29udHJvbEFyZWFWaXNpYmxllIiM
+C3JlY2VudF91cmxzlF2UjBNzYXZlZFdpZGdldEdlb21ldHJ5lENCAdnQywADAAAAAAB6AAAAoAAA
+AtMAAALdAAAAewAAAL4AAALSAAAC3AAAAAAAAAAABgAAAAB7AAAAvgAAAtIAAALclIwLc2hlZXRf
+bmFtZXOUfZSMBnNvdXJjZZRLAIwDdXJslGgMjA1kb21haW5fZWRpdG9ylH2UjAtfX3ZlcnNpb25f
+X5RLAowQY29udGV4dF9zZXR0aW5nc5RdlCiMFW9yYW5nZXdpZGdldC5zZXR0aW5nc5SMB0NvbnRl
+eHSUk5QpgZR9lCiMBnZhbHVlc5R9lCiMCXZhcmlhYmxlc5RdlGgYfZRoJF2UKF2UKIwJRmVhdHVy
+ZSA1lIwUT3JhbmdlLmRhdGEudmFyaWFibGWUjBBEaXNjcmV0ZVZhcmlhYmxllJOUSwCMO0Npdmls
+LCBDb21wdXRlciBTY2llbmNlLCBFbGVjdHJpY2FsLCBNZWNoYW5pY2FsLCBkZXBhcnRtZW50lIll
+XZQojAlGZWF0dXJlIDaUaCxLAIwSRmFpbCwgUGFzcywgcmVzdWx0lIllXZQojAlGZWF0dXJlIDGU
+aCqMDlN0cmluZ1ZhcmlhYmxllJOUSwJoDIllXZQojAlGZWF0dXJlIDKUaDRLAmgMiWVdlCiMCUZl
+YXR1cmUgM5RoNEsCaAyJZV2UKIwJRmVhdHVyZSA0lGg0SwJoDIllZXNoGksCdYwKYXR0cmlidXRl
+c5RoKV2UKIwFQ2l2aWyUjBBDb21wdXRlciBTY2llbmNllIwKRWxlY3RyaWNhbJSMCk1lY2hhbmlj
+YWyUjApkZXBhcnRtZW50lGWGlIwJRmVhdHVyZSA2lF2UKIwERmFpbJSMBFBhc3OUjAZyZXN1bHSU
+ZYaUhpSMBW1ldGFzlCiMCUZlYXR1cmUgMZRLA4aUaDZLA4aUaDhLA4aUaDpLA4aUdJSMCmNsYXNz
+X3ZhcnOUKYwSbW9kaWZpZWRfdmFyaWFibGVzlF2UdWJoHymBlH2UKGgifZQoaCRdlGgYfZRoJF2U
+KF2UKIwMc2VwYWwgbGVuZ3RolGgqjBJDb250aW51b3VzVmFyaWFibGWUk5RLAGgMiGVdlCiMC3Nl
+cGFsIHdpZHRolGhdSwBoDIhlXZQojAxwZXRhbCBsZW5ndGiUaF1LAGgMiGVdlCiMC3BldGFsIHdp
+ZHRolGhdSwBoDIhlXZQojARpcmlzlGgsSwGMLElyaXMtc2V0b3NhLCBJcmlzLXZlcnNpY29sb3Is
+IElyaXMtdmlyZ2luaWNhlIllZXNoGksCdWg7KIwMc2VwYWwgbGVuZ3RolEsChpSMC3NlcGFsIHdp
+ZHRolEsChpSMDHBldGFsIGxlbmd0aJRLAoaUjAtwZXRhbCB3aWR0aJRLAoaUdJRoSiloUYwEaXJp
+c5RdlCiMC0lyaXMtc2V0b3NhlIwPSXJpcy12ZXJzaWNvbG9ylIwOSXJpcy12aXJnaW5pY2GUZYaU
+hZRoUl2UdWJldS4=
+</properties>
+		<properties node_id="1" format="literal">{'auto_commit': True, 'color_by_class': True, 'controlAreaVisible': True, 'savedWidgetGeometry': None, 'select_rows': True, 'show_attribute_labels': True, 'show_distributions': False, 'stored_selection': {'rows': [], 'columns': []}, 'stored_sort': [], '__version__': 1}</properties>
+	</node_properties>
+	<session_state>
+		<window_groups />
+	</session_state>
+</scheme>
